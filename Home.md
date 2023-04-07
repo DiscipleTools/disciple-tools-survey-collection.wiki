@@ -61,6 +61,9 @@ See it in the form:
 
 ![image](https://user-images.githubusercontent.com/24901539/230599647-053cd2ed-3190-4aea-af9c-e749e1dfeb0e.png)
 
+Note: To remove a field from the form: hide the field or move it to a different tile.
+
+
 ### Each user will have a overview on their dashboard if they log in:
 
 ![image](https://user-images.githubusercontent.com/24901539/230599842-8fac666b-ce39-47b4-9408-5cf7df699ea9.png)
