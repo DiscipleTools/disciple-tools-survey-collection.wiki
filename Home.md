@@ -52,3 +52,25 @@ We'll want to create a new "Report Survey Collection" Link type:
 ![image](https://user-images.githubusercontent.com/24901539/230596695-ff686d20-0ff8-48ea-8723-6a83a75de10b.png)
 
 ### Customize Form Fields
+
+Add a new field to the Tracking tile:
+
+![bibles_given](https://user-images.githubusercontent.com/24901539/230599662-bccf6ae2-920f-4e2a-9b47-2736b8076647.gif)
+
+See it in the form:
+
+![image](https://user-images.githubusercontent.com/24901539/230599647-053cd2ed-3190-4aea-af9c-e749e1dfeb0e.png)
+
+### Each user will have a overview on their dashboard if they log in:
+
+![image](https://user-images.githubusercontent.com/24901539/230599842-8fac666b-ce39-47b4-9408-5cf7df699ea9.png)
+
+### Each user will have access to the global dashboard to see the group's progress.
+
+Under the Metrics Tab:
+
+![image](https://user-images.githubusercontent.com/24901539/230600399-6306ee91-94c5-4e1a-bf5a-34d6618af88b.png)
+
+
+![image](https://user-images.githubusercontent.com/24901539/230600477-9cd241b3-118d-44dc-892a-aa0329880a34.png)
+
