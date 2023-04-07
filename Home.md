@@ -1,4 +1,6 @@
-Welcome to the disciple-tools-survey-collection wiki!
+Lead Lag Survey Reporting Admin Docs
+
+Here is an overview of the features and instructions on setting up automated reminders and changing the form's fields.
 
 
 Required Plugins:
@@ -26,6 +28,19 @@ Here you can see some stats and a button to open the page the user will use to s
 ### Submitting a new form:
 
 ![image](https://user-images.githubusercontent.com/24901539/230596064-d27baf93-aefe-4a7d-8adb-df944d98d85b.png)
+
+### Each submitted form is created as a Report record:
+
+![image](https://user-images.githubusercontent.com/24901539/230597804-5d6ab285-2c96-4af1-84f5-9140c07d1cf7.png)
+
+### Each Report record has
+
+- Assigned to the User who submitted the form
+- A tracking tile with the submitted values
+- A Statistics tile
+
+![image](https://user-images.githubusercontent.com/24901539/230598411-b22f23cc-453d-4336-8388-463c3510abfc.png)
+
 
 ### Weekly email to fill out the form.
 
